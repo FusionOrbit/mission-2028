@@ -1,0 +1,3 @@
+MISSION 2028 — GATE ME
+Extract the ZIP, then open the Mission2028 folder in VS Code (File > Open Folder). Open index.html in a browser or use Live Server. Use the same browser and URL/path to retain progress. Export JSON backups regularly. No database or internet required. Progress is not synced with ChatGPT Space.
+Sources: GATE_2028_ME_Study_Plan.pdf and ME_2026_Syllabus.pdf. Daily tasks after the first five days are derived from the weekly routine. Syllabus checkboxes represent topic groups, not exam weight. GA categories come from the plan. Actual PYQs and scores must be entered by you. Check the official 2028 syllabus when released.
